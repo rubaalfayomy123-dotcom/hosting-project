@@ -1,0 +1,631 @@
+
+
+
+
+.hero{
+
+width: 100%;
+float:left;
+
+
+}
+.container{
+
+    margin: 20px;
+}
+.hero--content{
+
+    
+    float: left;
+    width: 500px;
+    text-align: center;
+    margin-left: 20px;
+    margin: auto;
+    
+    
+
+}
+.hero--content h1{
+
+    text-align: left;
+    font-size: 60px;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    
+    
+}
+.hero--content p{
+
+   text-align: left;
+   color: gray;
+   font-size: larger;
+   font-family: "Inter", sans-serif;
+   font-weight: 300;
+
+   
+}
+.hero--img {
+
+    
+    width: 25%;
+    margin-left: 100px;
+    margin-top: 50px;
+    float: left;
+    
+    
+
+    
+    
+}
+img {
+    border-radius: 20px;
+    width: 384px;
+
+}
+#S {
+
+    background-color: black;
+    color: white;
+    height: 60px;
+    float: left;
+    border-radius: 10px;
+    font-size: larger;
+    text-align: center;
+    padding: 25px 25px 40px ;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+}
+#L {
+background-color: white;
+    color: gray;
+    height: 60px;
+    float: left;
+    border-radius: 10px;
+    margin-left: 10px;
+    font-size: larger;
+    padding: 25px 25px 40px ;
+    border-color: gray;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+
+
+
+}
+.clr{
+    
+
+    clear: both;
+}
+/* sectin 2 */
+.why-chooce-us{
+    /* background-color: aqua; */
+    display: inline-block;
+    margin-top: 120px;
+    padding-top: 20px;
+    
+    
+    
+}
+.container{
+   
+    
+    /* background-color: blueviolet; */
+    width: 90%;
+    margin: auto;
+    
+    
+}
+.title{
+    margin: auto;
+    /* background-color: blue; */
+    display: block;
+    width: 90%;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    
+
+
+}
+
+.title h2 {
+    font-size: 40px;
+    font-weight: 700;
+    
+
+}
+.title p {
+    font-size: large;
+    padding-bottom: 20px;
+    font-weight: 400;
+    color: gray;
+    width: 60%;
+    margin: auto;
+}
+.benfit-cards{
+margin: auto;
+width: 90%;
+/* background-color: rgb(16, 31, 31); */
+
+
+}
+  .card1 {
+    float: left;
+    width: 30%;
+    background-color:rgba(0, 0, 255 ,.2);
+    border-radius: 20px;
+    height: 200px;
+    margin: 10px;
+    padding: 5px;
+
+    
+}
+.card2 {
+    float: left;
+    width: 30%;
+    background-color:rgba(0, 255, 98, 0.2);
+    border-radius: 20px;
+    height: 200px;
+    margin: 10px;
+    padding: 5px;
+
+    
+}
+.card3 {
+    float: left;
+    width: 30%;
+    background-color:rgba(196, 29, 159, 0.2);
+    border-radius: 20px;
+    height: 200px;
+    margin: 10px;
+    padding: 5px;
+    
+
+    
+}
+.card1  img{
+    width: 50px;
+    margin-left: 150px;
+    margin-top: 20px;
+    border-radius: 10px;
+
+    
+   
+}
+.card2  img{
+    width: 50px;
+    margin-left: 150px;
+    margin-top: 20px;
+    border-radius: 10px;
+   
+}
+.card3  img{
+    width: 50px;
+    margin-left: 150px;
+    margin-top: 20px;
+    border-radius: 10px;
+   
+}
+.card1 h3{
+text-align: center;
+font-family: "Inter", sans-serif;
+font-weight: 600;
+
+}
+.card2 h3{
+text-align: center;
+font-family: "Inter", sans-serif;
+font-weight: 600;
+
+}
+.card3 h3{
+text-align: center;
+font-family: "Inter", sans-serif;
+font-weight: 600;
+
+}
+.card1 p{
+    font-size: large;
+    text-align: center;
+    font-size: 15px;
+    color: gray;
+    padding: 5px;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+
+
+}
+.card2 p{
+    font-size: large;
+    text-align: center;
+    font-size: 15px;
+    color: gray;
+    padding: 5px;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+
+}
+.card3 p{
+    font-size: large;
+    text-align: center;
+    font-size: 15px;
+    color: gray;
+    padding: 5px;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+
+}
+.clr{
+    clear: both;
+}
+.image img {
+width: 500px;
+float: left;
+margin-left: 70px;
+margin-top: 70px;
+
+}
+.content{
+    width: 500px;
+    float: right;
+    margin-right: 100px;
+    margin-top: 20px;
+}
+.content h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: xx-large;
+}
+.sec1{
+    border-left: solid 3px;
+    
+}
+.sec1 p{
+    margin-left: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+
+}
+.sec1 h3{
+    margin-left:20px ;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+.sec2{
+    border-left: solid 3px;
+    
+}
+.sec2 p{
+    margin-left: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+
+}
+.sec2 h3{
+    margin-left:20px ;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+.sec3{
+    border-left: solid 3px;
+    
+}
+.sec3 p{
+    margin-left: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+
+}
+.sec3 h3{
+    margin-left:20px ;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+.clr{
+    clear: both;
+}
+
+.container {
+    width: 80%;
+    /* background-color: rgb(13, 13, 31); */
+    margin: auto;
+
+}
+.testimonials{
+    margin-top: 100px;
+    padding: 50px;
+    background-color: rgba(128, 128, 128 ,.1);
+    width: 100%;
+}
+.title{
+    width: 90%;
+    
+}
+.reviews{
+    width: 90%;
+    margin: auto;
+    
+}
+.card {
+
+    width: 25%;
+    margin: 10px;
+    float: left;
+    padding: 30px;
+    border-radius: 20px;
+    
+
+
+}
+.card img{
+
+width: 70px;
+float: left;
+border-radius: 40px;
+
+}
+.card h4 {
+
+    float: right;
+    text-align: center;
+    margin: 0%;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+.card p {
+
+    float: right;
+    text-align: center;
+    color: gray;
+font-family: "Inter", sans-serif;
+font-weight: 500;
+}
+
+#img1{
+background-color:rgba(67, 214, 224, 0.1) ;
+border: solid 1px rgba(0, 0, 255,.2);
+}
+#img2{
+    background-color: rgba(0, 255, 255,.1);
+    border: solid 1px rgba(0, 128, 0,.2);
+}
+#img3{
+    background-color: rgba(165, 42, 42 ,.1);
+    border: solid 1px rgba(165, 42, 42,.2);
+}
+.clr{
+    clear: both;
+}
+.statistics{
+    width: 90%;
+    margin: auto;
+    border-radius: 20px;
+    margin-top: 50px;
+    
+ 
+}
+.item{
+    float: left;
+    width: 25%;
+    margin: auto;
+    background-color: rgba(136, 136, 228, 0.1); 
+    
+}
+.item h4  {
+    text-align: center;
+    font-size: xx-large;
+    font-family: "Inter", sans-serif;
+    font-weight: 900;
+}
+.item p{
+    text-align: center;
+    font-size: large;
+    color: grey;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+}
+.clr{
+    clear: both;
+}
+
+/* sec3 */
+.container{
+    
+  
+}
+#title3{
+    
+    width: 100%;
+    font-family: 'inter'sans-serif;
+}
+form{
+    
+    width: 80%;
+    margin: auto;
+    padding: 40px;
+    background-color: rgba(128, 128, 128,.1);
+    border-radius: 20px;
+   
+    
+    
+}
+input{
+    
+    width: 100%;
+    height: 60px;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128,.1);
+    border:solid 1px gray;
+    margin-top: 20px;
+    padding: 20px;
+    
+
+}
+.firstname{
+    width: 45%;
+    float: left;
+    margin-bottom: 20px;
+
+}
+.lastname{
+    width: 45%;
+    float: right;
+    margin-bottom: 20px;
+    
+}
+select{
+    width: 100%;
+    margin: auto;
+    height: 60px;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128,.1);
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding: 20px;
+
+    
+}
+textarea{
+    width: 100%;
+    margin: auto;
+    height: 100px;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128,.1);
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    padding: 20px;
+}
+option{
+    font-size: large;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    
+    
+}
+ 
+#join{
+    width: 100%;
+    height: 60px;
+    margin: auto;
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+    font-size: x-large;
+    font-family: "Inter", sans-serif;
+    border-radius: 20px;
+}
+.clr{
+    clear: both;
+}
+::placeholder{
+    font-size: larger;
+     font-family: 'inter' sans-serif;
+} 
+label{
+    font-size: large;
+    color: rgb(22, 20, 20);
+    margin-bottom: 40px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+}
+#form{
+    width: 100%;
+    margin-left: 18%;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    margin-top: 20px;
+    color: gray;
+    font-size: small;
+}
+
+
+/* footer */
+.footer{
+    background-color: rgb(23, 23, 46);
+    margin-top: 100px;
+    padding: 40px;
+    
+
+}
+.contact{
+    width: 90%;
+    margin: auto;
+    
+   
+    
+}
+.fitcore{
+    width: 45%;
+    float: left;
+    color:gray;
+    font-family: "Inter", sans-serif;
+}
+.fitcore h3{
+    font-weight: 700;
+    font-size: xx-large;
+    color: white;
+}
+.fitcore a{
+    color: gray;
+}
+.Quick-Links {
+    width: 25%;
+    float: left;
+    color:white;
+    font-family: "Inter", sans-serif;
+    font-weight:500 ;
+    font-size: large;
+
+}
+.links{
+    font-size: medium;
+    margin-top: 40px;
+}
+.Quick-Links a{
+    color: gray;
+}
+.contact_info{
+    width: 25%;
+    float: left;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    margin-left: 50px;
+}
+.social-link{
+    color: gray;
+   margin: auto;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: large;
+
+}
+.tel{
+    color: gray;
+}
+.contact_info p{
+    color: gray;
+
+}
+
+
+.rights {
+    width: 90%;
+    display: inline-block;
+    font-family: "Inter", sans-serif;
+    color: gray;
+    margin-left: 50px;
+    border-top: solid 1px gray;
+    
+}
+
+.policy p{
+    float: right;
+    margin-left: 10px;
+}
+
+
+.clr{
+    clear: both;
+}
